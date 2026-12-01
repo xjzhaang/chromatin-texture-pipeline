@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "chromatin-texture-pipeline: chromatin texture, contrast and foci in DAPI images of nuclei on flat substrates and microgrooves"
+authors:
+  - family-names: "Zhang"
+    given-names: "Xingjian"
+    affiliation: "LadHyX, Ecole Polytechnique"
+license: MIT
+repository-code: "https://github.com/xjzhaang/chromatin-texture-pipeline"
+date-released: "2026-12-01"
+version: "1.0.0"

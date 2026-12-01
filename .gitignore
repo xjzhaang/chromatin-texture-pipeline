@@ -1,0 +1,15 @@
+# data and results are never committed (unpublished data)
+*.tif
+*.tiff
+*.npy
+*.parquet
+*.csv
+!groups_example.csv
+results/
+masks/
+# Cellpose models (except the one shipped with the pipeline)
+CP_*
+!models/CP_dapinuclei
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
